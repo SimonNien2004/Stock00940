@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11",
+  "fetched_at": "2026-12-12",
   "sources": {
     "price": "FinMind",
     "dividends": "FinMind",
@@ -7,7 +7,7 @@
     "inst": "FinMind"
   },
   "warnings": [],
-  "expected_date": "2026-12-10",
+  "expected_date": "2026-12-11",
   "stale_days": 0,
-  "last_price_date": "2026-12-10"
+  "last_price_date": "2026-12-11"
 }

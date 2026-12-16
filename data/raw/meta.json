@@ -1,15 +1,13 @@
 {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-17",
   "sources": {
-    "price": "FinMind＋yfinance",
+    "price": "FinMind",
     "dividends": "FinMind",
     "taiex": "FinMind",
     "inst": "FinMind"
   },
-  "warnings": [
-    "FinMind 尚未更新 2026-12-16，這幾天的價格由 yfinance 補上"
-  ],
-  "expected_date": "2026-12-15",
+  "warnings": [],
+  "expected_date": "2026-12-16",
   "stale_days": 0,
   "last_price_date": "2026-12-16"
 }

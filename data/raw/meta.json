@@ -1,13 +1,15 @@
 {
-  "fetched_at": "2026-12-24",
+  "fetched_at": "2026-12-25",
   "sources": {
     "price": "FinMind",
     "dividends": "FinMind",
     "taiex": "FinMind",
     "inst": "FinMind"
   },
-  "warnings": [],
-  "expected_date": "2026-12-24",
-  "stale_days": 0,
+  "warnings": [
+    "價格資料停在 2026-12-24，比最近的工作日少 1 天（可能是休市，或資料源還沒更新）"
+  ],
+  "expected_date": "2026-12-25",
+  "stale_days": 1,
   "last_price_date": "2026-12-24"
 }

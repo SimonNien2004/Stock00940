@@ -80,7 +80,9 @@
     "taiex": "FinMind",
     "inst": "FinMind"
   },
-  "generated_at": "2027-01-01 00:06",
-  "data_stale_days": 0,
-  "data_warnings": []
+  "generated_at": "2027-01-02 00:28",
+  "data_stale_days": 1,
+  "data_warnings": [
+    "價格資料停在 2026-12-31，比最近的工作日少 1 天（可能是休市，或資料源還沒更新）"
+  ]
 }
